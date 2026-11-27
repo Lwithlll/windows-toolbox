@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "url": "https://github.com/Lwithlll/windows-toolbox/releases/download/v1.0.0/WindowsToolbox.exe",
+  "url": "https://lwithlll.github.io/windows-toolbox/download/WindowsToolbox.exe",
   "sha256": "9b487ccee00c48e01729a7868a09689080ae35e8190a8ac573481c4219c5c4f0",
   "size": 66481886,
   "notes": "· 35 项网络诊断\n· 进程清理与网络测速\n· 修复引导对齐、单实例与主题切换"
