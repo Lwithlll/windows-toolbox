@@ -411,6 +411,18 @@ html.js .reveal.in { opacity: 1; transform: none; filter: none; }
   .dock span { display: none; }
   .tip { max-width: calc(100vw - 32px); white-space: normal; text-align: center; border-radius: 14px; }
 }
+
+/* 主题切换：View Transition 圆形揭示，从点击位置扩散 */
+::view-transition-old(root){mix-blend-mode:normal;animation:none;z-index:0}
+::view-transition-new(root){mix-blend-mode:normal;z-index:1;
+  animation:.5s cubic-bezier(.16,1,.3,1) wt-theme-reveal}
+@keyframes wt-theme-reveal{
+  from{clip-path:circle(0px at var(--vt-x,50%) var(--vt-y,50%))}
+  to{clip-path:circle(var(--vt-r,150%) at var(--vt-x,50%) var(--vt-y,50%))}
+}
+@media (prefers-reduced-motion:reduce){
+  ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+}
 </style>
 </head>
 <body>
@@ -646,8 +658,18 @@ function setTheme(mode) {
   document.documentElement.dataset.theme = mode;
   try { localStorage.setItem("theme", mode); } catch (e) {}
 }
-document.getElementById("themeBtn").addEventListener("click", function () {
-  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+document.getElementById("themeBtn").addEventListener("click", function (ev) {
+  var root = document.documentElement;
+  var mode = root.dataset.theme === "dark" ? "light" : "dark";
+  var x = ev.clientX || window.innerWidth / 2;
+  var y = ev.clientY || window.innerHeight / 2;
+  var r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.style.setProperty("--vt-x", x + "px");
+  root.style.setProperty("--vt-y", y + "px");
+  root.style.setProperty("--vt-r", r + "px");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!document.startViewTransition || reduce) { setTheme(mode); return; }
+  document.startViewTransition(function () { setTheme(mode); });
 });
 
 /* ---------- scroll progress + pinned header ---------- */
