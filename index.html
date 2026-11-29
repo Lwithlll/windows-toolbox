@@ -219,10 +219,10 @@ h1 .line > span {
 
 /* 截图跟随主题与语言 */
 .shot-variant{display:none}
-html[data-theme="light"][data-lang="zh"] .shot-light-zh,
-html[data-theme="light"][data-lang="en"] .shot-light-en,
-html[data-theme="dark"][data-lang="zh"]  .shot-dark-zh,
-html[data-theme="dark"][data-lang="en"]  .shot-dark-en{display:block}
+html[data-theme="light"][data-lang="zh"] .shot-variant[class*="light-zh"],
+html[data-theme="light"][data-lang="en"] .shot-variant[class*="light-en"],
+html[data-theme="dark"][data-lang="zh"]  .shot-variant[class*="dark-zh"],
+html[data-theme="dark"][data-lang="en"]  .shot-variant[class*="dark-en"]{display:block}
 
 /* ============================================================ screenshot */
 .shot {
