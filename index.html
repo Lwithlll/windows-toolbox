@@ -217,6 +217,13 @@ h1 .line > span {
   opacity: 0; animation: fadeUp .9s var(--ease) .64s forwards;
 }
 
+/* 截图跟随主题与语言 */
+.shot-variant{display:none}
+html[data-theme="light"][data-lang="zh"] .shot-light-zh,
+html[data-theme="light"][data-lang="en"] .shot-light-en,
+html[data-theme="dark"][data-lang="zh"]  .shot-dark-zh,
+html[data-theme="dark"][data-lang="en"]  .shot-dark-en{display:block}
+
 /* ============================================================ screenshot */
 .shot {
   margin: clamp(48px, 8vh, 76px) 0 0;
@@ -476,7 +483,24 @@ html.js .reveal.in { opacity: 1; transform: none; filter: none; }
   <p class="meta"><span data-en>63.4 MB · no installer · 1 file</span><span data-zh>63.4 MB · 无需安装 · 单文件</span></p>
 
   <figure class="shot reveal" style="--d:1">
-    <img src="img/main.png" alt="Windows 工具箱主界面示意图" width="923" height="696">
+    <img class="shot shot-variant clean-light-en" src="img/variants/clean-light-en.png" alt="Windows 工具箱 · 进程清理" width="980" height="900">
+    <img class="shot shot-variant clean-light-zh" src="img/variants/clean-light-zh.png" alt="Windows 工具箱 · 进程清理" width="980" height="900">
+    <img class="shot shot-variant clean-dark-en" src="img/variants/clean-dark-en.png" alt="Windows 工具箱 · 进程清理" width="980" height="900">
+    <img class="shot shot-variant clean-dark-zh" src="img/variants/clean-dark-zh.png" alt="Windows 工具箱 · 进程清理" width="980" height="900">
+  </figure>
+
+  <figure class="shot reveal" style="--d:1">
+    <img class="shot shot-variant diag-light-en" src="img/variants/diag-light-en.png" alt="Windows 工具箱 · 网络诊断" width="980" height="900">
+    <img class="shot shot-variant diag-light-zh" src="img/variants/diag-light-zh.png" alt="Windows 工具箱 · 网络诊断" width="980" height="900">
+    <img class="shot shot-variant diag-dark-en" src="img/variants/diag-dark-en.png" alt="Windows 工具箱 · 网络诊断" width="980" height="900">
+    <img class="shot shot-variant diag-dark-zh" src="img/variants/diag-dark-zh.png" alt="Windows 工具箱 · 网络诊断" width="980" height="900">
+  </figure>
+
+  <figure class="shot reveal" style="--d:1">
+    <img class="shot shot-variant speed-light-en" src="img/variants/speed-light-en.png" alt="Windows 工具箱 · 网络测速" width="980" height="900">
+    <img class="shot shot-variant speed-light-zh" src="img/variants/speed-light-zh.png" alt="Windows 工具箱 · 网络测速" width="980" height="900">
+    <img class="shot shot-variant speed-dark-en" src="img/variants/speed-dark-en.png" alt="Windows 工具箱 · 网络测速" width="980" height="900">
+    <img class="shot shot-variant speed-dark-zh" src="img/variants/speed-dark-zh.png" alt="Windows 工具箱 · 网络测速" width="980" height="900">
   </figure>
 
   <section id="what">
