@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "url": "https://lwithlll.github.io/windows-toolbox/download/WindowsToolbox.exe",
-  "sha256": "fb53be382fde4f3640c9470c5e4dca021b36aa66341abdc1b4a0d6a64f6ceff8",
-  "size": 66482023,
+  "sha256": "57eab6f7b914418676ba5053d1fac2e5ffaafd9c2587e7c87d2099c84d0f86fe",
+  "size": 66483670,
   "notes": "· 35 项网络诊断\n· 进程清理与网络测速\n· 修复引导对齐、单实例与主题切换"
 }
