@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Windows Toolbox — 进程清理 · 网络诊断 · 测速</title>
-<meta name="description" content="Windows Toolbox: end the processes you pick, run 35 read-only network checks, and measure the real link speed. 进程清理 · 网络诊断 · 测速">
+<title>Windows 工具箱 — 进程清理 · 网络诊断</title>
+<meta name="description" content="一键结束占内存的进程，并提供网络诊断，测速">
 <meta name="color-scheme" content="dark light">
 <style>
 :root{
@@ -158,16 +158,16 @@ html.vt-running body{transition:none !important}
 
 <main>
 
-  <p class="eyebrow reveal">Windows 10 / 11 · 64-bit · no installer</p>
+  <p class="eyebrow reveal">Windows 10 / 11 · 64-bit </p>
 
   <h1 class="reveal">
-    <span data-en>Free the memory.<br><span class="dim">Find the network fault.</span></span>
-    <span data-zh>释放内存，<br><span class="dim">查清网络故障。</span></span>
+    <span data-en>Windows Toolbox</span>
+    <span data-zh>Windows 工具箱</span>
   </h1>
 
   <p class="lede reveal">
-    <span data-en>One 66 MB executable with three jobs: end the processes you pick, run 35 read-only checks on your connection, and measure what the link actually delivers. No install, no runtime, no background service.</span>
-    <span data-zh>一个 66 MB 的单文件程序，做三件事：结束你勾选的进程、对网络做 35 项只读检查、实测链路真实速度。无需安装，无需运行库，不后台驻留。</span>
+    <span data-en>One click ends the processes you choose — anything but system processes — frees the memory they hold, and brings you network diagnostics and a speed test.</span>
+    <span data-zh>本工具箱可一键结束除系统外的进程，释放空间，并提供网络诊断与测速服务。</span>
   </p>
 
   <div class="cta-row reveal">
@@ -177,13 +177,13 @@ html.vt-running body{transition:none !important}
         <path d="M12 4v12m0 0l-4.5-4.5M12 16l4.5-4.5M4 20h16"/>
       </svg>
     </a>
-    <a class="ghost" href="#what" data-en>See what it does</a>
-    <a class="ghost" href="#what" data-zh>看看它能做什么</a>
+    <a class="ghost" href="#what" data-en>See details</a>
+    <a class="ghost" href="#what" data-zh>查看详情</a>
   </div>
 
   <p class="meta reveal">
-    <span data-en>66 MB · single file · unsigned · a working connection is required the first time you sign in</span>
-    <span data-zh>66 MB · 单文件 · 未签名 · 首次登录需要联网</span>
+    <span data-en>66 MB</span>
+    <span data-zh>66 MB </span>
   </p>
 
   <figure class="reveal">
@@ -194,10 +194,10 @@ html.vt-running body{transition:none !important}
   </figure>
 
   <section id="what">
-    <div class="sec-head reveal"><span class="num">01</span><h2 data-en>Three jobs</h2><h2 data-zh>三个功能</h2></div>
+    <div class="sec-head reveal"><span class="num">01</span><h2 data-en>Two jobs</h2><h2 data-zh>两大功能</h2></div>
     <p class="body reveal">
-      <span data-en>Everything lives in one window. No tray icon, no update daemon, no scheduled task.</span>
-      <span data-zh>全部在一个窗口里。没有托盘常驻，没有更新守护进程，没有计划任务。</span>
+      <span data-en>Everything lives in one window with two tabs. No tray icon, no updater daemon, no scheduled task.</span>
+      <span data-zh>所有东西都在一个窗口的两个标签页里。没有托盘常驻，没有更新守护进程，没有计划任务。</span>
     </p>
 
     <div class="cards">
@@ -212,18 +212,6 @@ html.vt-running body{transition:none !important}
         <h3 data-en>35 read-only checks</h3><h3 data-zh>35 项只读检查</h3>
         <p data-en>Adapter, IP, gateway, ARP, routes, DNS, proxy, hosts, firewall, MTU, packet loss, handshake time, TIME_WAIT — with raw data and advice for anything that looks wrong.</p>
         <p data-zh>网卡、IP、网关、ARP、路由、DNS、代理、hosts、防火墙、MTU、丢包、握手耗时、TIME_WAIT——每一项都给原始数据，出问题的附处理建议。</p>
-      </div>
-      <div class="card reveal">
-        <span class="tag" data-en>SPEED</span><span class="tag" data-zh>网络测速</span>
-        <h3 data-en>Download, upload, latency</h3><h3 data-zh>下载、上传、延迟</h3>
-        <p data-en>A live curve while it runs, a gauge for the result, and the node's own location. If you ran a test, the numbers go into the exported report.</p>
-        <p data-zh>边测边画曲线，结果用仪表盘呈现，并显示测速节点归属地。跑过测速，数据会自动并入导出的报告。</p>
-      </div>
-      <div class="card reveal">
-        <span class="tag" data-en>REPORT</span><span class="tag" data-zh>报告</span>
-        <h3 data-en>One text file, no upload</h3><h3 data-zh>一个文本文件，不上传</h3>
-        <p data-en>Health score, the items worth attention, and the raw data behind each one. It is written to disk — the program never sends it anywhere.</p>
-        <p data-zh>健康度评分、需要关注的项，以及每一项背后的原始数据。报告只写到本地磁盘，程序不会把它发到任何地方。</p>
       </div>
     </div>
   </section>
@@ -240,14 +228,14 @@ html.vt-running body{transition:none !important}
         <td data-en>Adapter model and link speed · IP config · loopback · gateway reachability and ARP · default route · DNS servers · public egress</td>
         <td data-zh>网卡型号与协商速率 · IP 配置 · 回环 · 网关连通与 ARP · 默认路由 · DNS 服务器 · 公网出口</td></tr>
       <tr><th data-en>Config</th><th data-zh>配置</th>
-        <td data-en>hosts entries · DNS servers · proxy settings · PAC script · firewall state · VPN and virtual adapters · network services</td>
-        <td data-zh>hosts 记录 · DNS 服务器 · 代理设置 · PAC 脚本 · 防火墙状态 · VPN 与虚拟网卡 · 网络服务</td></tr>
+        <td data-en>hosts entries · DNS servers · proxy settings · firewall state · VPN and virtual adapters · network services</td>
+        <td data-zh>hosts 记录 · DNS 服务器 · 代理设置 · 防火墙状态 · VPN 与虚拟网卡 · 网络服务</td></tr>
       <tr><th data-en>Quality</th><th data-zh>质量</th>
-        <td data-en>Packet loss · latency and jitter · DNS resolve time · TCP handshake · connection count and TIME_WAIT · adapter error counters · port blocking · path MTU</td>
-        <td data-zh>丢包 · 延迟与抖动 · DNS 解析耗时 · TCP 握手 · 连接数与 TIME_WAIT · 网卡错误计数 · 端口封锁 · 路径 MTU</td></tr>
+        <td data-en>Packet loss · latency and jitter · DNS resolve time · TCP handshake · connection count and TIME_WAIT · adapter error counters</td>
+        <td data-zh>丢包 · 延迟与抖动 · DNS 解析耗时 · TCP 握手 · 连接数与 TIME_WAIT · 网卡错误计数</td></tr>
       <tr><th data-en>System</th><th data-zh>系统</th>
-        <td data-en>Clock sync · routing table · listening ports · MTU · IPv6 egress</td>
-        <td data-zh>时间同步 · 路由表 · 监听端口 · MTU · IPv6 出口</td></tr>
+        <td data-en>Clock sync · routing table · listening ports · MTU</td>
+        <td data-zh>时间同步 · 路由表 · 监听端口 · MTU</td></tr>
     </table>
 
     <figure class="reveal" style="margin-top:28px">
@@ -261,8 +249,8 @@ html.vt-running body{transition:none !important}
   <section>
     <div class="sec-head reveal"><span class="num">03</span><h2 data-en>Speed test &amp; report</h2><h2 data-zh>测速与报告</h2></div>
     <p class="body reveal">
-      <span data-en>Download, upload, ping and jitter with a live chart. If you ran a test, the numbers are folded into the exported report; if you did not, the section is simply absent.</span>
-      <span data-zh>下载、上传、延迟、抖动，边测边画曲线。跑过测速，数据会自动并入导出的报告；没跑就不出现在报告里。</span>
+      <span data-en>Download, upload, latency and jitter, with a live chart while it runs. Once you have run a test, the numbers are folded into the exported report.</span>
+      <span data-zh>下载、上传、延迟、抖动，边测边画曲线。跑过测速，数据会自动并入导出的报告。</span>
     </p>
     <figure class="reveal">
     <img class="shot shot-variant speed-light-en" src="img/variants/speed-light-en.png" alt="Speed test" width="980" height="900">
@@ -272,28 +260,8 @@ html.vt-running body{transition:none !important}
     </figure>
   </section>
 
-  <section id="account">
-    <div class="sec-head reveal"><span class="num">04</span><h2 data-en>Account &amp; privacy</h2><h2 data-zh>账号与隐私</h2></div>
-    <p class="body reveal">
-      <span data-en>Using the program requires signing in with an email address. You enter it once, receive a six-digit code, and you are in. The code is valid for two minutes and is used once.</span>
-      <span data-zh>使用本程序需要用邮箱登录：填一次邮箱，收一个六位验证码，输入即可。验证码两分钟内有效，且只能用一次。</span>
-    </p>
-
-    <ul class="claims">
-      <li class="reveal"><span class="x">—</span><span data-en><b>Your password never leaves the machine.</b> It is hashed with PBKDF2-SHA256 and stored only in <code>%LOCALAPPDATA%\ProcessCleanerWpf</code>.</span><span data-zh><b>密码不会离开本机。</b>用 PBKDF2-SHA256 哈希后只存在 <code>%LOCALAPPDATA%\ProcessCleanerWpf</code> 里。</span></li>
-      <li class="reveal"><span class="x">—</span><span data-en><b>What our server receives:</b> your email address, and the fact that a code was requested. Nothing else — no process list, no network results, no device details.</span><span data-zh><b>服务器会收到什么：</b>你的邮箱地址，以及“有人请求了一个验证码”这件事。除此之外没有别的——没有进程列表、没有诊断结果、没有设备信息。</span></li>
-      <li class="reveal"><span class="x">—</span><span data-en><b>What is stored on the server:</b> nothing permanent. Codes live in a temporary file and are deleted once used or expired.</span><span data-zh><b>服务器上存了什么：</b>没有长期数据。验证码放在临时文件里，用过或过期即删除。</span></li>
-      <li class="reveal"><span class="x">—</span><span data-en><b>No analytics, no telemetry, no ads.</b> There is no third-party SDK in this program.</span><span data-zh><b>没有埋点、没有遥测、没有广告。</b>程序里没有任何第三方 SDK。</span></li>
-    </ul>
-
-    <div class="note reveal" style="margin-top:26px">
-      <span data-en><b>The verification mail is sent through QQ Mail</b>, so Tencent relays it and can see the recipient address, just like any other email.</span>
-      <span data-zh><b>验证码邮件通过 QQ 邮箱发出</b>，因此腾讯会经手这封邮件并能看到收件地址，这和其他邮件没有区别。</span>
-    </div>
-  </section>
-
   <section id="safe">
-    <div class="sec-head reveal"><span class="num">05</span><h2 data-en>What it won't do</h2><h2 data-zh>它不做什么</h2></div>
+    <div class="sec-head reveal"><span class="num">04</span><h2 data-en>What it won't do</h2><h2 data-zh>它不做什么</h2></div>
 
     <ul class="claims">
       <li class="reveal"><span class="x">—</span><span data-en><b>Diagnostics never write.</b> No settings changed, no cache cleaned, no data uploaded.</span><span data-zh><b>诊断全程只读。</b>不改设置、不清缓存、不上传数据。</span></li>
@@ -303,28 +271,28 @@ html.vt-running body{transition:none !important}
     </ul>
 
     <div class="note reveal" style="margin-top:26px">
-      <span data-en><b>Only these parts talk to the network:</b> sign-in (our server), the update check (GitHub), diagnostics (ping / DNS / TCP / HTTP probes) and the speed test (100–300 MB of transfer, depending on speed). The last two only run when you start them.</span>
-      <span data-zh><b>只有这几处会联网：</b>登录（我们的服务器）、检查更新（GitHub）、网络诊断（ping / DNS / TCP / HTTP 探测）和网络测速（100–300 MB，取决于网速）。后两项只在你主动开始时才跑。</span>
+      <span data-en><b>Two features make network requests, both user-initiated:</b> diagnostics (ping / DNS / TCP / HTTP probes) and the speed test (~100 MB of transfer).</span>
+      <span data-zh><b>只有两个功能会联网，且都由你主动触发：</b>网络诊断（ping / DNS / TCP / HTTP 探测）和网络测速（约 100 MB 流量）。</span>
     </div>
   </section>
 
   <section>
-    <div class="sec-head reveal"><span class="num">06</span><h2 data-en>Antivirus</h2><h2 data-zh>杀毒软件</h2></div>
+    <div class="sec-head reveal"><span class="num">05</span><h2 data-en>Antivirus</h2><h2 data-zh>杀毒软件</h2></div>
     <p class="body reveal">
       <span data-en>The exe is unsigned and unpacks native modules at launch. Both trip heuristic scanners, so Defender, Huorong or 360 may flag it. That is a packaging artefact, not behaviour.</span>
       <span data-zh>程序未做代码签名，且是单文件自解压结构，两者都会让启发式引擎警觉，Defender、火绒、360 可能报毒。这是打包方式导致的误报。</span>
     </p>
     <p class="body reveal">
-      <span data-en>If you would rather not whitelist it, the cleanup half can be replaced by Task Manager and the diagnostics half by <code>ipconfig</code> and <code>ping</code> — it will just take longer.</span>
+      <span data-en>If you are unsure about it, the cleanup half can be replaced by Task Manager and the diagnostics half by <code>ipconfig</code> and <code>ping</code> — it just takes longer.</span>
       <span data-zh>如果不放心，清理这部分可以用任务管理器替代，诊断这部分可以用 <code>ipconfig</code> 和 <code>ping</code> 手动完成——只是慢一些。</span>
     </p>
   </section>
 
   <section>
-    <div class="sec-head reveal"><span class="num">07</span><h2 data-en>Download</h2><h2 data-zh>下载</h2></div>
+    <div class="sec-head reveal"><span class="num">06</span><h2 data-en>Download</h2><h2 data-zh>下载</h2></div>
     <p class="body reveal">
-      <span data-en>One file. Double-click, no unzip. The first sign-in needs an internet connection.</span>
-      <span data-zh>一个文件，双击即用，不用解压。首次登录需要联网。</span>
+      <span data-en>One file. Double-click, no unzip.</span>
+      <span data-zh>一个文件，双击即用，不用解压。</span>
     </p>
     <div class="cta-row reveal">
       <a class="btn" href="https://github.com/Lwithlll/windows-toolbox/releases/latest">
@@ -334,21 +302,13 @@ html.vt-running body{transition:none !important}
         </svg>
       </a>
     </div>
-
-    <p class="note reveal" style="margin-top:22px">
-      <span data-en><b>Windows Toolbox.exe</b> · v1.1.0 · 66,509,814 bytes · verify before you run:</span>
-      <span data-zh><b>Windows Toolbox.exe</b> · v1.1.0 · 66,509,814 字节 · 运行前请核对：</span>
-    </p>
-    <p class="meta reveal" style="word-break:break-all">
-      <code>0F3F57636920BF7A2B20462F365D6CA5EE0910FD49A24E861CD87A0831BA7A50</code>
-    </p>
   </section>
 
 </main>
 
 <footer>
-  <span>© 2026 Windows Toolbox</span>
-  <span><a href="mailto:Aflyers@outlook.com">Aflyers@outlook.com</a></span>
+  <span>© 2026 Windows 工具箱</span>
+  <span>Aflyers@outlook.com</span>
 </footer>
 
 <script>
