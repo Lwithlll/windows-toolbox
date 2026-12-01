@@ -80,7 +80,7 @@ Windows 10 / 11 · 64-bit · 免安装 · 约 66 MB
 
 - **登录**：向 `https://toolbox-auth.wwh.us.ci` 发送邮箱、换取验证码（全程 HTTPS）。
 - **网络诊断**：向网关、DNS 服务器、公共 DNS 和常见网站发起 ping / DNS 解析 / TCP 连接 / HTTP 请求，用来判断通不通。
-- **网络测速**：向测速节点下载/上传数据，用量取决于带宽（实测约 250 MB），用来测速。
+- **网络测速**：向测速节点下载/上传数据，用量取决于带宽和时长，通常 100–300 MB，用来测速。
 - **检查更新**：访问 GitHub raw 拉取 `update.json`，只在有更新时提示。
 - **公网 IP 归属地**：诊断时会向 `ipip.net` / `3322.net` / `pconline` 查询出口 IP 的归属地，**对方能看到你的公网 IP**。
 
@@ -109,7 +109,7 @@ Windows 10 / 11 · 64-bit · 免安装 · 约 66 MB
 报告包含计算机名、系统版本、网卡型号、MAC 地址、IP、网关、DNS 等设备与网络信息。发给 AI 或第三方前请自行检查。
 
 **测速消耗多少流量？**
-约 100 MB，取决于你的带宽和节点。
+通常 100–300 MB，取决于带宽和节点。
 
 ### 从源码构建
 
@@ -175,7 +175,7 @@ The first launch requires an **email verification code**: enter your address, re
 
 ### Network access
 
-Apart from sign-in, requests are limited to: diagnostics (ping / DNS / TCP / HTTP probes), the speed test (a few hundred MB, depending on bandwidth), the update check (GitHub raw, also once silently 4 s after launch), and public-IP geolocation lookups (`ipip.net` / `3322.net` / `pconline`) — **those services see your public IP**. Sign-in posts your email address to `https://toolbox-auth.wwh.us.ci` over HTTPS.
+Apart from sign-in, requests are limited to: diagnostics (ping / DNS / TCP / HTTP probes), the speed test (typically 100–300 MB, depending on bandwidth), the update check (GitHub raw, also once silently 4 s after launch), and public-IP geolocation lookups (`ipip.net` / `3322.net` / `pconline`) — **those services see your public IP**. Sign-in posts your email address to `https://toolbox-auth.wwh.us.ci` over HTTPS.
 
 ### Antivirus
 
