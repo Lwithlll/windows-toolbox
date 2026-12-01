@@ -16,7 +16,7 @@ Windows 10 / 11 · 64-bit · 免安装 · 约 66 MB
 
 **[⬇ 下载最新版本](https://github.com/Lwithlll/windows-toolbox/releases/latest)**
 
-下载后双击 `Windows工具箱.exe` 即可，不需要解压或安装。
+下载后双击 `Windows Toolbox.exe` 即可，不需要解压或安装；首次打开需要用邮箱验证码登录。
 
 <!-- 发布时把下面这行替换成你的 VirusTotal 链接
 [VirusTotal 报告](https://www.virustotal.com/gui/file/<sha256>) · SHA-256: `<hash>`
@@ -62,10 +62,23 @@ Windows 10 / 11 · 64-bit · 免安装 · 约 66 MB
 - **不改注册表、不写系统目录、不开机自启、不装服务。**
 - **不做后台驻留**：关掉窗口进程就结束。
 
+### 账号与登录
+
+首次使用需要用**邮箱验证码**登录：填邮箱 → 收一封六位验证码 → 输入即可。验证码 2 分钟内有效，且只能用一次。
+
+- **密码不上传。** 密码用 PBKDF2-SHA256（120k 次迭代 + 随机盐）哈希后，只存在本机 `%LOCALAPPDATA%\ProcessCleanerWpf\account.json`。
+- **服务器只收到：** 你的邮箱地址，以及"请求了一个验证码"。没有进程列表、没有诊断结果、没有设备信息。
+- **服务器不存长期数据。** 验证码写在临时文件里，用过或过期即删除。
+- **没有埋点、没有遥测、没有第三方 SDK。**
+- 验证码邮件通过 QQ 邮箱发出，因此腾讯会经手该邮件并能看到收件地址。
+
+> 登录是硬性前置：不开网络或用不了服务器时，程序无法进入主界面。
+
 ### 关于联网
 
-程序本身不联网，只有下面几处会发请求，且都由你主动触发（检查更新除外，它在启动 4 秒后也会静默查一次，失败不打扰）：
+登录之外，只有下面几处会发请求（检查更新除外，它在启动 4 秒后也会静默查一次，失败不打扰）：
 
+- **登录**：向 `https://toolbox-auth.wwh.us.ci` 发送邮箱、换取验证码（全程 HTTPS）。
 - **网络诊断**：向网关、DNS 服务器、公共 DNS 和常见网站发起 ping / DNS 解析 / TCP 连接 / HTTP 请求，用来判断通不通。
 - **网络测速**：向测速节点下载/上传数据，用量取决于带宽（实测约 250 MB），用来测速。
 - **检查更新**：访问 GitHub raw 拉取 `update.json`，只在有更新时提示。
@@ -126,7 +139,7 @@ Windows 10 / 11 · 64-bit · no installer · no runtime · ~66 MB
 
 **[⬇ Download the latest release](https://github.com/Lwithlll/windows-toolbox/releases/latest)**
 
-Run `Windows工具箱.exe`. No unzip, no install.
+Run `Windows Toolbox.exe`. No unzip, no install. The first launch asks for an email verification code.
 
 > The executable is not code-signed. See [Antivirus](#antivirus).
 
@@ -148,9 +161,21 @@ Run `Windows工具箱.exe`. No unzip, no install.
 - Cleanup always asks first, and tells you how many processes it will end.
 - No registry writes, no services, no autostart, no background process.
 
+### Account &amp; sign-in
+
+The first launch requires an **email verification code**: enter your address, receive a six-digit code, type it in. The code is valid for two minutes and works once.
+
+- **Your password never leaves the machine.** It is hashed with PBKDF2-SHA256 (120k iterations, random salt) and stored only in `%LOCALAPPDATA%\ProcessCleanerWpf\account.json`.
+- **Our server receives:** your email address, and the fact that a code was requested. No process list, no diagnostic results, no device details.
+- **Nothing permanent is stored server-side.** Codes live in a temporary file and are deleted once used or expired.
+- **No analytics, no telemetry, no third-party SDK.**
+- The mail is relayed through QQ Mail, so Tencent handles it and can see the recipient address.
+
+> Sign-in is mandatory: without a working connection to the server, the main window will not open.
+
 ### Network access
 
-Requests are limited to: diagnostics (ping / DNS / TCP / HTTP probes), the speed test (a few hundred MB, depending on bandwidth), the update check (GitHub raw, also once silently 4 s after launch), and public-IP geolocation lookups (`ipip.net` / `3322.net` / `pconline`) — **those services see your public IP**.
+Apart from sign-in, requests are limited to: diagnostics (ping / DNS / TCP / HTTP probes), the speed test (a few hundred MB, depending on bandwidth), the update check (GitHub raw, also once silently 4 s after launch), and public-IP geolocation lookups (`ipip.net` / `3322.net` / `pconline`) — **those services see your public IP**. Sign-in posts your email address to `https://toolbox-auth.wwh.us.ci` over HTTPS.
 
 ### Antivirus
 
