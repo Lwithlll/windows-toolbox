@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "c86b3d93d798b558bb1209db88b7d81ca6d2ae73504053829075149fc60a394a",
-  "size": 66511216,
-  "notes": "· 设置页卡片居中修正（窗口高度动态，之前偏下 50px）\n· 设置页动画更顺：卡片与进程列表启用位图缓存\n· 每次启动检查更新，有新版直接弹窗"
+  "sha256": "5a149de48e7205fde578f0101ae5bd4bf3d559119e09e145a62e14ccfc65395a",
+  "size": 66511442,
+  "notes": "· 修复 Esc 可绕过登录页（严重）\n· 修复下载更新时按 Esc 仍会静默安装\n· 修复 --restarted 导致双开\n· 修复设置页切语言后左侧导航不更新\n· 修复启动检查更新弹窗被设置页遮住"
 }
