@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "9a41def41124b9d5b40f5e126cbdf30a24e43bc106a9385674c30268205cbd90",
-  "size": 66510990,
-  "notes": "· 修复设置页检查更新卡住\n· 每次启动都检查更新，有新版直接弹窗\n· 设置页打开/关闭与分类切换加入过渡动画\n· 修复切换语言后左侧导航文字不更新"
+  "sha256": "c86b3d93d798b558bb1209db88b7d81ca6d2ae73504053829075149fc60a394a",
+  "size": 66511216,
+  "notes": "· 设置页卡片居中修正（窗口高度动态，之前偏下 50px）\n· 设置页动画更顺：卡片与进程列表启用位图缓存\n· 每次启动检查更新，有新版直接弹窗"
 }
