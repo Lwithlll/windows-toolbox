@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "011ba7978a976123974922a611d7915d53d227a270cb46c67216799805f1df78",
-  "size": 66510360,
-  "notes": "· 新增邮箱验证码登录，登录接口走 HTTPS\n· 管理员会话每次启动需重新登录\n· 修复引导页码 1/6→3/6、7/6 跳号\n· 修复引导内切换语言跳回主界面\n· 更新包校验改为强制，清单缺 sha256 即拒绝安装\n· 主程序更名为 Windows Toolbox.exe\n· 设置页隐藏验证服务地址\n· 检查更新改用 Pages 镜像，兼容国内网络"
+  "sha256": "9a41def41124b9d5b40f5e126cbdf30a24e43bc106a9385674c30268205cbd90",
+  "size": 66510990,
+  "notes": "· 修复设置页检查更新卡住\n· 每次启动都检查更新，有新版直接弹窗\n· 设置页打开/关闭与分类切换加入过渡动画\n· 修复切换语言后左侧导航文字不更新"
 }
