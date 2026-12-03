@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "e7c77c49cdbdbe327808b0bf30c69d7d6320c446bf7c8a754c7bf4f5f7a446a1",
-  "size": 71209001,
-  "notes": "· 人机验证位置与外观重做（注册在按钮右侧）\n· 通过验证才发码，发码后 60s 倒计时\n· 修复密码长度导致跳过验证\n· 白名单新增子进程同步开关（默认开）"
+  "sha256": "3825e0cb7650da6f8f2c196764c8e120277df82442270bc4372e1912b9b9ba58",
+  "size": 71230510,
+  "notes": "· 人机验证按 captcha.html 1:1 复刻，修复旋转漂移\n· 修复已注册邮箱可重复注册（后端校验）\n· 新增同时移出子进程开关\n· 搜索输入防抖，不再卡顿\n· 新增用户协议勾选，不勾选无法登录注册"
 }
