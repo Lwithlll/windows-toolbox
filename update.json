@@ -1,7 +1,7 @@
 {
-  "version": "1.1.9",
+  "version": "1.2.0",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "e4b4200b569115c1bb32820a1a58776c2c974b56e8144d35fa0974edf3d550c1",
-  "size": 71203930,
-  "notes": "· 更新/重启后不再要求重新登录（已注册登录的用户）\n· 人机验证改为点击式，出现在登录/注册上方\n· 发送验证码不再单独弹验证"
+  "sha256": "e7c77c49cdbdbe327808b0bf30c69d7d6320c446bf7c8a754c7bf4f5f7a446a1",
+  "size": 71209001,
+  "notes": "· 人机验证位置与外观重做（注册在按钮右侧）\n· 通过验证才发码，发码后 60s 倒计时\n· 修复密码长度导致跳过验证\n· 白名单新增子进程同步开关（默认开）"
 }
