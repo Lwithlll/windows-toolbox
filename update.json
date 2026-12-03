@@ -1,7 +1,7 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "a4c44110db0718152980aaec4fb08bcd98875764606be621dd451b97c95a1221",
-  "size": 71182334,
-  "notes": "· 账户同步接口修正\n· 管理员口令不再明文存储（运行时解码）\n· 调试器检测\n· ReadyToRun 预编译"
+  "sha256": "039888d7db98a5983d297e3fe7785a3cd26151029c9e3a434fdb2fde1dc14893",
+  "size": 71181136,
+  "notes": "· 修复更新后桌面图标跑回左上角（改为覆盖写入，保留文件标识）\n· 更新弹窗不再出现在引导页/登录页\n· 清理更新残留文件"
 }
