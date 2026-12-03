@@ -26,7 +26,7 @@ Windows 10 / 11 · 64-bit · 免安装 · 约 66 MB
 
 ### 截图
 
-![进程清理](docs/img/clean.png)
+![进程清理](img/variants/clean-light-zh.png)
 
 ### 它做什么
 
@@ -145,7 +145,7 @@ Run `Windows Toolbox.exe`. No unzip, no install. The first launch asks for an em
 
 ### Screenshot
 
-![Process cleanup](docs/img/clean.png)
+![Process cleanup](img/variants/clean-light-zh.png)
 
 ### What it does
 
