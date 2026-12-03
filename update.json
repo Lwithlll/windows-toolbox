@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "aab3394e31b2ba79b39495c8e0e861ddc8f5efa2be2ed2598afe234c46b5e23f",
-  "size": 66515371,
-  "notes": "· 账户同步接口修正（改用 .php 路径）\n· 注册后账户自动同步后端，换电脑可登录\n· 支持用户名+密码登录"
+  "sha256": "a4c44110db0718152980aaec4fb08bcd98875764606be621dd451b97c95a1221",
+  "size": 71182334,
+  "notes": "· 账户同步接口修正\n· 管理员口令不再明文存储（运行时解码）\n· 调试器检测\n· ReadyToRun 预编译"
 }
