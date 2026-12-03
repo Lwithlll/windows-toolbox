@@ -1,7 +1,7 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "e6ada970d4185fbbfe4cd88a1af8b606e5fd19c194600f1ce90c31894069c34e",
-  "size": 71188369,
-  "notes": "· 更新完成后弹「更新完成」提示\n· 移除「跳过此版本」，只保留「稍后」\n· 修复更新后桌面图标跑回左上角\n· 更新弹窗不再出现在引导页/登录页"
+  "sha256": "e4b4200b569115c1bb32820a1a58776c2c974b56e8144d35fa0974edf3d550c1",
+  "size": 71203930,
+  "notes": "· 更新/重启后不再要求重新登录（已注册登录的用户）\n· 人机验证改为点击式，出现在登录/注册上方\n· 发送验证码不再单独弹验证"
 }
