@@ -1,7 +1,7 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "b6598bc729db3e394c674cb0274870832f6343a882007f54c3ed5a381ac85c48",
-  "size": 66515865,
-  "notes": "· 修复切主题后设置页消失\n· 修复语言下拉框要按住才能打开\n· 诊断单项超 60 秒自动跳过\n· 注册新增用户名，支持用户名+密码登录\n· 登录框改为邮箱或用户名\n· 发验证码/登录前增加人机验证"
+  "sha256": "aab3394e31b2ba79b39495c8e0e861ddc8f5efa2be2ed2598afe234c46b5e23f",
+  "size": 66515371,
+  "notes": "· 账户同步接口修正（改用 .php 路径）\n· 注册后账户自动同步后端，换电脑可登录\n· 支持用户名+密码登录"
 }
