@@ -1,7 +1,7 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "039888d7db98a5983d297e3fe7785a3cd26151029c9e3a434fdb2fde1dc14893",
-  "size": 71181136,
-  "notes": "· 修复更新后桌面图标跑回左上角（改为覆盖写入，保留文件标识）\n· 更新弹窗不再出现在引导页/登录页\n· 清理更新残留文件"
+  "sha256": "e6ada970d4185fbbfe4cd88a1af8b606e5fd19c194600f1ce90c31894069c34e",
+  "size": 71188369,
+  "notes": "· 更新完成后弹「更新完成」提示\n· 移除「跳过此版本」，只保留「稍后」\n· 修复更新后桌面图标跑回左上角\n· 更新弹窗不再出现在引导页/登录页"
 }
