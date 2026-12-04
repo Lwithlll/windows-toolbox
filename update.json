@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "032e6431220a2a43e17ac4c78379a19634ea43dfd89a745d8a2b96290e3ecbae",
-  "size": 71234027,
-  "notes": "· 更新说明跟随界面语言\n· 下载支持断点续传，中断后不用重下\n· 安装包缓存，安装前关闭可直接秒装",
-  "notesEn": "· Update notes now follow the UI language\n· Downloads resume from where they stopped\n· The package is cached, so a restart installs instantly"
+  "sha256": "6f16fa74700bb9acc49264bbcd038fe642950be929e0cdeca33bec0318853389",
+  "size": 71232852,
+  "notes": "· 修复设置里的开关点了没反应",
+  "notesEn": "· Fixed settings switches not responding to clicks"
 }
