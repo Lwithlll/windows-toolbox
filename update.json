@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "7b7044d14f330ec55bd68450c29b3b98e4a2ec0f9e148995908c4c908ef7e344",
-  "size": 71230499,
-  "notes": "· 更新说明跟随界面语言\n· 安装包下载后缓存，中断后无需重下\n· 下载失败自动清理临时文件",
-  "notesEn": "· Update notes now follow the UI language\n· Downloaded package is cached, no re-download after interruption\n· Temp files are cleaned up when a download fails"
+  "sha256": "032e6431220a2a43e17ac4c78379a19634ea43dfd89a745d8a2b96290e3ecbae",
+  "size": 71234027,
+  "notes": "· 更新说明跟随界面语言\n· 下载支持断点续传，中断后不用重下\n· 安装包缓存，安装前关闭可直接秒装",
+  "notesEn": "· Update notes now follow the UI language\n· Downloads resume from where they stopped\n· The package is cached, so a restart installs instantly"
 }
