@@ -1,8 +1,42 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "6f16fa74700bb9acc49264bbcd038fe642950be929e0cdeca33bec0318853389",
-  "size": 71232852,
-  "notes": "· 修复设置里的开关点了没反应",
-  "notesEn": "· Fixed settings switches not responding to clicks"
+  "sha256": "b12163fb45d8a869769ba50130310e030db12125cb17814e6d16b9644fd3d20a",
+  "size": 71247437,
+  "notes": "· 国内分片加速下载，速度约为 GitHub 的 28 倍\n· 分片支持断点续传，校验失败自动换源\n· 更新说明跟随界面语言\n· 修复设置开关点击无反馈",
+  "notesEn": "· Faster downloads in mainland China via segmented mirror\n· Segments resume after interruption; falls back to other sources on checksum mismatch\n· Update notes follow the UI language\n· Fixed settings switches not responding",
+  "parts": [
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p0",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p1",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p2",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p3",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p4",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p5",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p6",
+      "size": 10000000
+    },
+    {
+      "url": "https://toolbox-auth.wwh.us.ci/wt.p7",
+      "size": 1247437
+    }
+  ]
 }
