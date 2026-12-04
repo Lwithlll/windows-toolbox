@@ -1,7 +1,8 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "4f8e00eb7c11f382bcb13324c1d9aacc5a01db2bb1e6a2b7a76c7cf8e6d803b2",
-  "size": 71231173,
-  "notes": "· 勾选框白勾、绿色填满\n· 人机验证淡出不再卡顿\n· 验证条收紧，避免挤压底部\n· 全面排查无遗留问题"
+  "sha256": "7b7044d14f330ec55bd68450c29b3b98e4a2ec0f9e148995908c4c908ef7e344",
+  "size": 71230499,
+  "notes": "· 更新说明跟随界面语言\n· 安装包下载后缓存，中断后无需重下\n· 下载失败自动清理临时文件",
+  "notesEn": "· Update notes now follow the UI language\n· Downloaded package is cached, no re-download after interruption\n· Temp files are cleaned up when a download fails"
 }
