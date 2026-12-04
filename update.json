@@ -1,42 +1,42 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.9",
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
-  "sha256": "ca5d9ae8b76924b4ca1de6610743003d5a187ddbd7ab99a45bb9ffbfb5820b1d",
-  "size": 71248959,
-  "notes": "· 分片下载失败自动回退整包\n· 分片加超时，读不满立即重试\n· 分片文件名带版本号，避免缓存串版本",
-  "notesEn": "· Falls back to full package when segmented download fails\n· Per-segment timeout; incomplete reads retry immediately\n· Versioned segment names avoid stale CDN cache",
+  "sha256": "95ab0f2f5e2ec70b4a4da273907ae4e335c019a92982f08499a05e2573b73df2",
+  "size": 71254447,
+  "notes": "· 修复分片下载覆盖写入的问题\n· 分片改为 4 路并行，速度提升约 2.5 倍\n· 分片读不满立即重试，不再拼出残缺文件\n· 管理员入口口令已更新",
+  "notesEn": "· Fixed segment overwrite that truncated the package\n· Segments download in 4 parallel streams (~2.5x faster)\n· Incomplete segments retry immediately\n· Admin passphrase updated",
   "parts": [
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p0",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p0",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p1",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p1",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p2",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p2",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p3",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p3",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p4",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p4",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p5",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p5",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p6",
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p6",
       "size": 10000000
     },
     {
-      "url": "https://toolbox-auth.wwh.us.ci/wt127.p7",
-      "size": 1248959
+      "url": "https://toolbox-auth.wwh.us.ci/wt129.p7",
+      "size": 1254447
     }
   ]
 }
