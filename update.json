@@ -3,8 +3,8 @@
   "url": "https://lwithlll.github.io/windows-toolbox/download/Windows.Toolbox.exe",
   "sha256": "95ab0f2f5e2ec70b4a4da273907ae4e335c019a92982f08499a05e2573b73df2",
   "size": 71254447,
-  "notes": "· 修复分片下载覆盖写入的问题\n· 分片改为 4 路并行，速度提升约 2.5 倍\n· 分片读不满立即重试，不再拼出残缺文件\n· 管理员入口口令已更新",
-  "notesEn": "· Fixed segment overwrite that truncated the package\n· Segments download in 4 parallel streams (~2.5x faster)\n· Incomplete segments retry immediately\n· Admin passphrase updated",
+  "notes": "· 修复分片下载覆盖写入的问题\n· 分片改为 4 路并行，速度提升约 2.5 倍\n· 分片读不满立即重试，不再拼出残缺文件",
+  "notesEn": "· Fixed segment overwrite that truncated the package\n· Segments download in 4 parallel streams (~2.5x faster)\n· Incomplete segments retry immediately",
   "parts": [
     {
       "url": "https://toolbox-auth.wwh.us.ci/wt129.p0",
